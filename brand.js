@@ -1,0 +1,1 @@
+window.BRAND={"slug": "stella-spa-hail", "latin": "STELLA", "primary": "#301e1a", "paper": "#fff9f1", "accent": "#b72d21", "font": "Brand", "services": ["خدمة تجريبية أ", "خدمة تجريبية ب", "خدمة تجريبية ج"], "name": "ستيلا سبا", "wa": "https://wa.me/966566635568"};
